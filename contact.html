@@ -15,7 +15,7 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Yoga Chapters home"><img src="favicon.svg" alt="" width="42" height="42"><span>yoga chapters</span></a>
+    <a class="brand brand-logo-link" href="index.html" aria-label="The Yoga Chapters home"><img class="brand-logo" src="logo.svg" alt="The Yoga Chapters"></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
       <a href="index.html">Home</a><a href="blog.html">Blog</a><a class="active" href="contact.html">Contact Us</a>
@@ -33,20 +33,25 @@
     </section>
     <section class="contact-panel" aria-labelledby="form-heading">
       <h2 id="form-heading">Write to Yoga Chapters</h2>
-      <form id="contact-form">
+      <form id="contact-form" action="https://formsubmit.co/hello@theyogachapters.com" method="POST">
+        <input type="hidden" name="_subject" value="New message from The Yoga Chapters website">
+        <input type="hidden" name="_next" value="https://theyogachapters.com/thanks.html">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_url" value="https://theyogachapters.com/contact.html">
+        <input class="honey-field" type="text" name="_honey" tabindex="-1" autocomplete="off">
         <label for="name">Name</label>
         <input id="name" name="name" type="text" autocomplete="name" required>
         <label for="email">Email</label>
         <input id="email" name="email" type="email" autocomplete="email" required>
         <label for="message">Message</label>
         <textarea id="message" name="message" rows="7" required></textarea>
-        <button class="button" type="submit">Prepare email</button>
-        <p class="form-note">This opens your email app with the message prepared. No information is stored on this website.</p>
+        <button class="button" type="submit">Send message</button>
+        <p class="form-note">Your message will be delivered to Yoga Chapters by our form service. Required fields are marked.</p>
       </form>
     </section>
   </main>
   <footer class="site-footer">
-    <a class="brand footer-brand" href="index.html"><img src="favicon.svg" alt="" width="36" height="36"><span>yoga chapters</span></a>
+    <a class="brand footer-brand brand-logo-link" href="index.html" aria-label="The Yoga Chapters home"><img class="brand-logo footer-logo" src="logo.svg" alt="The Yoga Chapters"></a>
     <p>Practice, one chapter at a time.</p><p class="copyright">© <span data-year></span> Yoga Chapters</p>
   </footer>
   <script src="script.js"></script>
