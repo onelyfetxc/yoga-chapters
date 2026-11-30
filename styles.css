@@ -229,3 +229,14 @@ form .button { justify-self: start; margin-top: 2rem; }
   .brand-logo { width: 190px; }
   .footer-logo { width: 205px; }
 }
+
+/* Preserve the complete portrait covers and their typography. */
+.article-grid .image-visual { height: 520px; min-height: 0; background: #f7f4eb; }
+.article-grid .featured-article .image-visual { height: 620px; min-height: 0; }
+.article-grid .image-visual img { width: 100%; height: 100%; object-fit: contain; }
+.article-hero-image { max-width: 700px; }
+.article-hero-image img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; }
+@media (max-width: 620px) {
+  .article-grid .image-visual,
+  .article-grid .featured-article .image-visual { height: 500px; }
+}
