@@ -209,3 +209,23 @@ form .button { justify-self: start; margin-top: 2rem; }
 .article-body a { color: var(--ink); text-decoration-color: var(--saffron); text-underline-offset: .25rem; }
 .article-body a:hover { color: var(--saffron); }
 .medical-note { margin: 3rem 0; padding: 1.5rem 1.7rem; border: 1px solid var(--line); background: var(--ivory); font-family: var(--sans); font-size: .95rem; line-height: 1.65; }
+
+
+/* Production brand and guide imagery */
+.brand-logo-link { line-height: 0; }
+.brand-logo { width: clamp(205px, 22vw, 285px); height: auto; }
+.footer-logo { width: clamp(190px, 20vw, 245px); }
+.image-visual { padding: 0; background: var(--mist); }
+.image-visual::before, .image-visual::after { display: none; }
+.image-visual img { width: 100%; height: 100%; object-fit: cover; }
+.article-hero-image { width: min(1080px, calc(100% - 2.8rem)); margin: clamp(2rem, 5vw, 4.5rem) auto 0; }
+.article-hero-image img { width: 100%; aspect-ratio: 12 / 7.6; object-fit: cover; }
+.honey-field { position: absolute !important; left: -9999px !important; width: 1px !important; height: 1px !important; opacity: 0 !important; }
+.thanks-page { min-height: 620px; padding: clamp(6rem, 12vw, 10rem) clamp(1.5rem, 12vw, 12rem); background: var(--ivory); }
+.thanks-page h1 { max-width: 900px; }
+.thanks-page > p:not(.eyebrow) { max-width: 620px; margin: 2rem 0; font-size: 1.15rem; }
+
+@media (max-width: 620px) {
+  .brand-logo { width: 190px; }
+  .footer-logo { width: 205px; }
+}
